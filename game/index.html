@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIDEWARDENS — a duel of elemental cards</title>
+<link rel="stylesheet" href="src/table-style.css">
+</head>
+<body>
+<main id="stage" aria-label="Tidewardens card game">
+  <div id="reef-glow" aria-hidden="true"></div>
+
+  <header id="top-bar">
+    <div id="brand"><span id="brand-mark">▲●◆■</span> TIDEWARDENS</div>
+    <div id="round-banner">ROUND <b id="round-number">1</b></div>
+    <div id="top-buttons">
+      <button id="sound-toggle" type="button" title="Toggle sound (M)">♪ SOUND ON</button>
+      <button id="restart-button" type="button" title="Restart duel (R)">↻ RESTART</button>
+    </div>
+  </header>
+
+  <section id="warden-row" aria-label="Opponent">
+    <div id="warden-portrait" aria-hidden="true"><span id="warden-face">♆</span></div>
+    <div id="warden-info">
+      <div class="fighter-name">WARDEN VEX <span class="fighter-tag">keeper of the drowned gate</span></div>
+      <div class="life-track"><div id="warden-life-fill"></div><span id="warden-life-text">34 / 34</span></div>
+      <div id="warden-badges"></div>
+    </div>
+    <div id="intent-card" aria-label="Opponent intent">
+      <div id="intent-label">⚠ VEX INTENDS</div>
+      <div id="intent-main">Attack 7</div>
+      <div id="intent-hint">Raise shield or stun him</div>
+    </div>
+    <div id="warden-hand" aria-label="Opponent hand"></div>
+    <div class="pile-box" id="warden-piles"></div>
+  </section>
+
+  <section id="arena" aria-label="Played cards and duel log">
+    <div id="played-row"></div>
+    <div id="chain-meter" aria-label="Resonance chain"></div>
+    <div id="duel-log" aria-live="polite"></div>
+    <div id="float-layer" aria-hidden="true"></div>
+  </section>
+
+  <section id="player-row" aria-label="Your hand">
+    <div id="player-info">
+      <div class="fighter-name">YOU <span class="fighter-tag">tidekeeper of the reef</span></div>
+      <div class="life-track hero"><div id="player-life-fill"></div><span id="player-life-text">30 / 30</span></div>
+      <div id="player-badges"></div>
+      <div id="energy-row" aria-label="Energy"></div>
+      <div class="pile-box" id="player-piles"></div>
+    </div>
+    <div id="player-hand" role="listbox" aria-label="Your cards. Click a card, or press its number key."></div>
+    <div id="turn-controls">
+      <button id="end-turn" type="button">END TURN ⏎</button>
+      <div id="controls-hint">Click card / keys 1–7<br>Enter = end turn · M = mute</div>
+    </div>
+  </section>
+
+  <div id="overlay" hidden>
+    <div id="overlay-panel">
+      <div id="overlay-kicker">▲ ● ◆ ■</div>
+      <h1 id="overlay-title">TIDEWARDENS</h1>
+      <p id="overlay-text"></p>
+      <div id="overlay-rules"></div>
+      <div id="overlay-stats"></div>
+      <button id="overlay-button" type="button">▶ PLAY THE DUEL</button>
+      <div id="overlay-foot">Keyboard + mouse · sound on for chimes · every duel is seeded and fair</div>
+    </div>
+  </div>
+</main>
+<script type="module" src="src/boot.js"></script>
+</body>
+</html>
